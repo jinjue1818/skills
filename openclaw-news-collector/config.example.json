@@ -1,0 +1,98 @@
+{
+  "sources": {
+    "chinese": [
+      {
+        "platform": "weibo",
+        "keywords": ["OpenClaw", "龙虾", "龙虾AI", "小龙虾", "AI代理"],
+        "enabled": true
+      },
+      {
+        "platform": "zhihu",
+        "keywords": ["OpenClaw", "龙虾AI", "AI Agent", "智能体"],
+        "enabled": true
+      },
+      {
+        "platform": "bilibili",
+        "keywords": ["OpenClaw", "龙虾", "AI教程"],
+        "enabled": true
+      },
+      {
+        "platform": "juejin",
+        "keywords": ["OpenClaw", "AI Agent", "智能体"],
+        "enabled": true
+      }
+    ],
+    "international": [
+      {
+        "platform": "twitter",
+        "keywords": ["OpenClaw", "Clawbot", "AIAgent", "AI Assistant"],
+        "enabled": true
+      },
+      {
+        "platform": "github",
+        "keywords": ["openclaw", "clawbot"],
+        "enabled": true
+      },
+      {
+        "platform": "reddit",
+        "subreddits": ["OpenClaw", "AIAgents", "artificial"],
+        "enabled": true
+      }
+    ]
+  },
+  "categories": {
+    "news": {
+      "name": "新闻动态",
+      "priority": 1,
+      "maxAge": "24h"
+    },
+    "tutorial": {
+      "name": "教程指南",
+      "priority": 2,
+      "maxAge": "7d"
+    },
+    "cases": {
+      "name": "成功案例",
+      "priority": 3,
+      "maxAge": "30d"
+    },
+    "discussion": {
+      "name": "技术讨论",
+      "priority": 4,
+      "maxAge": "7d"
+    },
+    "community": {
+      "name": "社区活动",
+      "priority": 5,
+      "maxAge": "7d"
+    }
+  },
+  "schedule": {
+    "daily": {
+      "enabled": true,
+      "time": "09:00",
+      "timezone": "Asia/Shanghai"
+    },
+    "weekly": {
+      "enabled": true,
+      "day": "monday",
+      "time": "09:00",
+      "timezone": "Asia/Shanghai"
+    }
+  },
+  "output": {
+    "format": "markdown",
+    "saveToFile": true,
+    "directory": "./openclaw-news",
+    "filenamePattern": "openclaw-news-YYYY-MM-DD.md"
+  },
+  "filters": {
+    "minEngagement": {
+      "likes": 10,
+      "shares": 5,
+      "comments": 3
+    },
+    "excludeKeywords": ["广告", "代写", "兼职"],
+    "includeKeywords": ["官方", "教程", "案例"]
+  }
+}
